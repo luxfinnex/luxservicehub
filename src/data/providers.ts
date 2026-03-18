@@ -1,0 +1,138 @@
+export interface Provider {
+  id: string;
+  name: string;
+  service: string;
+  category: string;
+  price: number;
+  rating: number;
+  reviews: number;
+  distance: string;
+  verified: boolean;
+  topFundi: boolean;
+  avatar: string;
+  location: string;
+  description: string;
+}
+
+export const providers: Provider[] = [
+  {
+    id: "1",
+    name: "James Mwangi",
+    service: "Plumbing & Pipe Fitting",
+    category: "fundi",
+    price: 1500,
+    rating: 4.8,
+    reviews: 124,
+    distance: "1.2km",
+    verified: true,
+    topFundi: true,
+    avatar: "JM",
+    location: "Westlands, Nairobi",
+    description: "Professional plumber with 8 years experience. I handle pipe fitting, water heater installation, and emergency plumbing repairs across Nairobi.",
+  },
+  {
+    id: "2",
+    name: "Grace Wanjiku",
+    service: "Home & Office Cleaning",
+    category: "cleaning",
+    price: 2000,
+    rating: 4.9,
+    reviews: 89,
+    distance: "0.8km",
+    verified: true,
+    topFundi: true,
+    avatar: "GW",
+    location: "Kilimani, Nairobi",
+    description: "Thorough and reliable cleaning services for homes and offices. I bring my own supplies and always leave the place spotless.",
+  },
+  {
+    id: "3",
+    name: "Kevin Otieno",
+    service: "Electrical Wiring & Repairs",
+    category: "fundi",
+    price: 2500,
+    rating: 4.7,
+    reviews: 67,
+    distance: "3.1km",
+    verified: true,
+    topFundi: false,
+    avatar: "KO",
+    location: "Embakasi, Nairobi",
+    description: "Licensed electrician specializing in residential and commercial wiring, circuit breaker installation, and electrical safety inspections.",
+  },
+  {
+    id: "4",
+    name: "Amina Hassan",
+    service: "Graphic Design & Branding",
+    category: "design",
+    price: 3000,
+    rating: 4.6,
+    reviews: 45,
+    distance: "5.0km",
+    verified: true,
+    topFundi: false,
+    avatar: "AH",
+    location: "CBD, Nairobi",
+    description: "Creative graphic designer offering logo design, flyers, social media graphics, and full brand identity packages for businesses.",
+  },
+  {
+    id: "5",
+    name: "Peter Kamau",
+    service: "Phone & Laptop Repair",
+    category: "repairs",
+    price: 800,
+    rating: 4.5,
+    reviews: 203,
+    distance: "2.4km",
+    verified: false,
+    topFundi: false,
+    avatar: "PK",
+    location: "Ngara, Nairobi",
+    description: "Fast and affordable phone screen replacements, laptop repairs, and software troubleshooting. All work has a 30-day warranty.",
+  },
+  {
+    id: "6",
+    name: "Faith Njeri",
+    service: "KCSE Math & Science Tutoring",
+    category: "tutoring",
+    price: 1000,
+    rating: 4.9,
+    reviews: 56,
+    distance: "1.8km",
+    verified: true,
+    topFundi: true,
+    avatar: "FN",
+    location: "Lavington, Nairobi",
+    description: "Experienced tutor helping students excel in KCSE Mathematics and Sciences. Home visits or online sessions available.",
+  },
+  {
+    id: "7",
+    name: "Samuel Odhiambo",
+    service: "Furniture & Carpentry",
+    category: "fundi",
+    price: 3500,
+    rating: 4.4,
+    reviews: 31,
+    distance: "4.2km",
+    verified: true,
+    topFundi: false,
+    avatar: "SO",
+    location: "Industrial Area, Nairobi",
+    description: "Custom furniture maker and carpenter. I build wardrobes, kitchen cabinets, shelves, and do all types of wood repairs.",
+  },
+  {
+    id: "8",
+    name: "Lucy Muthoni",
+    service: "Event Catering",
+    category: "catering",
+    price: 15000,
+    rating: 4.8,
+    reviews: 72,
+    distance: "6.0km",
+    verified: true,
+    topFundi: true,
+    avatar: "LM",
+    location: "Karen, Nairobi",
+    description: "Full-service catering for weddings, corporate events, and private parties. Kenyan and international cuisine.",
+  },
+];
